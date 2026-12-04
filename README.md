@@ -1,4 +1,4 @@
-# TwentyFour Web Games
+# Cap Themed Web Games
 
 A set of four lightweight, self-contained browser games built for the TwentyFour website (twentyfour.store). Each game is a single HTML file with its own styles and script. There are no frameworks, no external libraries and no build step.
 
