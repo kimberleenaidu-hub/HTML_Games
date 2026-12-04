@@ -1,4 +1,4 @@
-# Cap Themed Web Games
+<img width="2480" height="1652" alt="1" src="https://github.com/user-attachments/assets/0cfe5974-9bbc-4b7d-b7f6-5eda5bb17bba" /># Cap Themed Web Games
 
 A set of four lightweight, self-contained browser games built for the TwentyFour website (twentyfour.store). Each game is a single HTML file with its own styles and script. There are no frameworks, no external libraries and no build step.
 
@@ -76,8 +76,15 @@ Works in current versions of Chrome, Edge, Firefox and Safari on desktop and mob
 | Buttons look different | A theme's CSS may override button styles. Each game scopes its styles to its own container, but you can add `!important` to any rule that is being overridden. |
 | Best score not saved | The browser is blocking `localStorage`. |
 
+
 ## Ideas for the future
 
 - A leaderboard or a "score for a discount code" prize (needs a small server or plugin to be trustworthy).
 - Duck-under obstacles and unlockable cap skins in Cap Dash.
 - A "customer brief" round in Reseller Academy that matches budget and order size to the right branding option.
+
+<img width="2480" height="1652" alt="1" src="https://github.com/user-attachments/assets/eb7e84e9-297d-4420-b765-8688812eb54c" />
+<img width="2480" height="1320" alt="2" src="https://github.com/user-attachments/assets/7963e3c3-c2c7-4129-bf5d-1e7ebde16dee" />
+<img width="2480" height="1255" alt="3" src="https://github.com/user-attachments/assets/d4f4f4ab-6f2f-4e32-84d9-5e4d7ec5b257" />
+<img width="2480" height="1652" alt="4" src="https://github.com/user-attachments/assets/045df593-5d27-48d8-8fa9-8ba828ef8c55" />
+
